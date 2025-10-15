@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p id="demo"></p>
+     <script>
+        let MyNumber = 32;
+        document.getElementById("demo").innerHTML =
+        "Decimal 32 = " + "<br><br>" +
+        "Hexatrigesimal (base 36):" + MyNumber.toString(36) + "<br>" +
+        "Duotrigesimal (base 32):" + MyNumber.toString(32) + "<br>" +
+        "Hexadecimal (base 16):" + MyNumber.toString(16) + "<br>" +
+        "Duodecimal (base 12):" + MyNumber.toString(12) + "<br>" +
+        "Decimal (base 10):" + MyNumber.toString(10) + "<br>" +
+        "Octal (base 8):" + MyNumber.toString(8) + "<br>" +
+        "Binary (base 2):" + MyNumber.toString(2);
+    </script>
+</body>
+</html>

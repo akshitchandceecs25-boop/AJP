@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Button</title>
+</head>
+<body>
+    <p id="demo"></p>
+    <p id="demo1">Hi</p>
+    <button onclick="change()">change</button>
+    <button onclick="morning()">In the morning</button>
+    <button onclick="evening()">In the evening</button>
+    <script>
+
+     function morning(){
+        document.getElementById("demo").innerHTML="Good Morning !"
+
+    }
+    function evening(){
+        document.getElementById("demo").innerHTML="Good Evening !"
+    }
+    function change(){
+        document.getElementById("demo1").innerHTML="Nice Morning"
+    }
+    
+    </script>
+    
+    
+    
+</body>
+</html>

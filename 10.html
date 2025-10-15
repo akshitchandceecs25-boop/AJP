@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Akshith</title>
+</head>
+<body>
+    
+    <p style="color:blue;">Hi I AM AKSHITH.</p>
+    <label for="Name">Enter your name:</label>
+    <input type="text" id="Name" placeholder="Your name">
+    <button onclick="greetUser()">Submit</button>
+    <p id="Welcome"></p>
+    <script>
+        function greetUser(){
+            const name = document.getElementById("Name").value;
+            const greeting = "Welcome " + name + "!";
+            document.getElementById("Welcome").textContent = greeting;
+        }
+    </script>
+
+</body>
+</html>

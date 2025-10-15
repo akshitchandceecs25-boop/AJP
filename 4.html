@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<body>
+    <p style = "color:aquamarine">Greeting</p>
+    <button onclick="greetday()">In the Morning</button>
+    <button onclick="greetnit()">In the Night</button>
+    <p id="Good Morning"></p>
+    <p id="Good Night"></p>
+    <script>
+        function greetday(){
+            const greeting = "Good morning !" 
+            document.getElementById("Good Morning").textContent = greeting;
+           
+        }
+        function greetnit(){
+            const greeting = "Good Night" + "!";
+            document.getElementById("Good Night").textContent = greeting;
+        }
+    </script>
+</body>
+</html>
